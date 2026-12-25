@@ -1,8 +1,16 @@
 # XAUUSD Strategy Updates
 
+## 2026-12-25 — Live AO returned to 5/34
+
+- Published the sanitized public feed from source version `dc5bbf3f2dbe49c0a17bf88b13897195cfe83ce2`.
+- Current live default: **C1, cap 1, AO 5/34**.
+- AO 9/61 was tested on 25 Dec 2026 and rejected for live; it remains a dated test record only.
+- Live entry filters: M15 trio agreement, H1 volatility filter, M15 ATR(14) angle at least 50 degrees, and MACD(12,26) plus fast AO(5,34) momentum zero-line confirmation.
+- One entry per passing confirmation, one position at a time, 24-hour time exit.
+
 ## 2026-12-25 — Public feed started
 
 - Published the sanitized public feed from source version `9e6ae6264be9b3178c52e9a2344feb4423b56f24`.
-- Current live default: **C1, cap 1, AO 9/61**.
-- Live entry filters: M15 trio agreement, H1 volatility filter, M15 ATR(14) angle at least 50 degrees, and MACD(12,26) plus fast AO(9,61) momentum zero-line confirmation.
+- Current live default at that time: **C1, cap 1, AO 9/61**.
+- Live entry filters at that time: M15 trio agreement, H1 volatility filter, M15 ATR(14) angle at least 50 degrees, and MACD(12,26) plus fast AO(9,61) momentum zero-line confirmation.
 - One entry per passing confirmation, one position at a time, 24-hour time exit.
