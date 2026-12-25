@@ -4,10 +4,12 @@ Public, sanitized strategy updates from The Passive CEO. This feed contains the 
 
 - Machine-readable feed: `feed.json`
 - Human-readable update log: `UPDATES.md`
-- Source version: `9e6ae6264be9b3178c52e9a2344feb4423b56f24`
-- Source updated: `2026-12-25T11:58:58Z`
+- Source version: `dc5bbf3f2dbe49c0a17bf88b13897195cfe83ce2`
+- Source updated: `2026-12-25T13:23:34Z`
 
-## Current live default: C1, cap 1, AO 9/61
+## Current live default: C1, cap 1, AO 5/34
+
+AO 9/61 was tested on 25 Dec 2026 and rejected for the live setup; it is a dated test record only, not the live default. The live momentum AO returns to 5/34.
 
 ### Standing bias
 
@@ -26,8 +28,8 @@ After bias confirmation, look for an M15 entry in the bias direction only. A can
 - The H1 volatility filter passes.
 - M15 ATR(14) angle is at least **50 degrees**.
 - M15 momentum zero-line filter passes:
-  - BUY: MACD(12,26) line and fast AO(9,61) are above zero.
-  - SELL: MACD(12,26) line and fast AO(9,61) are below zero.
+  - BUY: MACD(12,26) line and fast AO(5,34) are above zero.
+  - SELL: MACD(12,26) line and fast AO(5,34) are below zero.
 
 ### Entry cap and exit
 
@@ -40,7 +42,7 @@ After bias confirmation, look for an M15 entry in the bias direction only. A can
 
 ## Evidence note
 
-The current live AO 9/61 cap-1 version was reported in the source strategy on 25 Dec 2026 with a small historical sample: 30 trades, 56.7% win rate, profit factor 2.22, maximum drawdown $72.86/oz, and net +$274.00/oz after the stated $0.47/oz round-trip cost, using HistData from 2021-01-01 to 2026-11-13. Treat this as research evidence, not a promise of future results. Paper-test changes before using real money.
+The current live AO 5/34 cap-1 version was reported in the source strategy on 25 Dec 2026 with a small historical sample: 29 trades, 55.2% win rate, +$9.65/trade, profit factor 2.24, maximum drawdown $72.86/oz, and net +$279.91/oz after the stated $0.47/oz round-trip cost, using HistData from 2021-01-01 to 2026-11-13. The bootstrap 95% interval for that sample includes zero, the best trade accounts for a large share of net, and the short post-2026-11-13 out-of-sample check is negative without its best trade. Treat this as research evidence, not a promise of future results. Paper-test changes before using real money.
 
 ## Update rule
 
