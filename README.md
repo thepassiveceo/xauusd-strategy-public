@@ -4,12 +4,14 @@ Public, sanitized strategy updates from The Passive CEO. This feed contains the 
 
 - Machine-readable feed: `feed.json`
 - Human-readable update log: `UPDATES.md`
-- Source version: `dc5bbf3f2dbe49c0a17bf88b13897195cfe83ce2`
-- Source updated: `2026-12-25T13:23:34Z`
+- Source version: `a98d6546a7186edbcc2efbc8e11b6fc4367f1854`
+- Source updated: `2026-12-25T13:32:16Z`
 
 ## Current live default: C1, cap 1, AO 5/34
 
 AO 9/61 was tested on 25 Dec 2026 and rejected for the live setup; it is a dated test record only, not the live default. The live momentum AO returns to 5/34.
+
+Source update on 25 Dec 2026 added documentation and a read-only paper signal checker for a research variant in the source; the live default did not change and remains C1, cap 1, AO 5/34.
 
 ### Standing bias
 
