@@ -1,37 +1,38 @@
 {
+  "evidence_note": "Historical research only; small sample (29 trades); bootstrap interval includes zero; not a promise of future results. Paper-test before real-money use.",
+  "feed_generated_at": "2026-12-25T13:24:33Z",
+  "files": {
+    "feed": "feed.json",
+    "readme": "README.md",
+    "updates": "UPDATES.md"
+  },
   "name": "XAUUSD Public Strategy Feed",
   "publisher": "The Passive CEO",
-  "version": "9e6ae6264be9b3178c52e9a2344feb4423b56f24",
-  "source_updated_at": "2026-12-25T11:58:58Z",
-  "feed_generated_at": "2026-12-25T13:05:00Z",
+  "source_updated_at": "2026-12-25T13:23:34Z",
   "status": "live",
   "strategy": {
-    "name": "C1 cap 1 AO 9/61",
+    "bias_confirmation": "All bias timeframes align, hold on a second consecutive hourly check, and H1 ZigZag gate agrees.",
+    "bias_flip": "Only on opposite confirmed alignment.",
     "bias_timeframes": [
       "H6",
       "H3",
       "H1",
       "M30"
     ],
-    "bias_confirmation": "All bias timeframes align, hold on a second consecutive hourly check, and H1 ZigZag gate agrees.",
-    "bias_flip": "Only on opposite confirmed alignment.",
-    "entry_timeframe": "M15",
+    "dated_test_record_not_live": "AO 9/61 tested 2026-12-25 and rejected for live",
+    "entry_cap_per_confirmation": 1,
     "entry_direction": "Bias direction only",
     "entry_filters": [
       "M15 MACD plus both AO readings agree with bias using ATR-scaled threshold",
       "H1 volatility filter passes",
       "M15 ATR(14) angle >= 50 degrees",
-      "BUY: MACD(12,26) and AO(9,61) above zero; SELL: both below zero"
+      "BUY: MACD(12,26) and AO(5,34) above zero; SELL: both below zero"
     ],
-    "entry_cap_per_confirmation": 1,
-    "max_open_positions": 1,
+    "entry_timeframe": "M15",
     "exit": "24-hour time exit; wait for a new passing confirmation before another entry",
+    "max_open_positions": 1,
+    "name": "C1 cap 1 AO 5/34",
     "research_variants_are_live": false
   },
-  "evidence_note": "Historical research only; small sample; not a promise of future results. Paper-test before real-money use.",
-  "files": {
-    "readme": "README.md",
-    "updates": "UPDATES.md",
-    "feed": "feed.json"
-  }
+  "version": "dc5bbf3f2dbe49c0a17bf88b13897195cfe83ce2"
 }
