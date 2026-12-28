@@ -1,15 +1,15 @@
 {
   "evidence_note": "Historical research only; small sample (29 trades); bootstrap interval includes zero; not a promise of future results. Paper-test before real-money use.",
-  "feed_generated_at": "2026-12-28T15:40:03Z",
+  "feed_generated_at": "2026-12-28T15:54:55Z",
   "files": {
     "feed": "feed.json",
     "readme": "README.md",
     "updates": "UPDATES.md"
   },
-  "latest_source_change": "Source only moved the Awesome Oscillator in the separate manual Pocket Options strategy document from 5/34 to 112/192, noting the live setup stays on AO 5/34; XAUUSD live default unchanged (C1, cap 1, AO 5/34).",
+  "latest_source_change": "Source only moved the Awesome Oscillator in the separate manual Pocket Options strategy document from 112/192 to 21/55, noting the live setup stays on AO 5/34; XAUUSD live default unchanged (C1, cap 1, AO 5/34).",
   "name": "XAUUSD Public Strategy Feed",
   "publisher": "The Passive CEO",
-  "source_updated_at": "2026-12-28T15:38:23Z",
+  "source_updated_at": "2026-12-28T15:46:00Z",
   "status": "live",
   "strategy": {
     "bias_confirmation": "All bias timeframes align, hold on a second consecutive hourly check, and H1 ZigZag gate agrees.",
@@ -35,5 +35,5 @@
     "name": "C1 cap 1 AO 5/34",
     "research_variants_are_live": false
   },
-  "version": "f648974e600077015ad836d73c96f2760cea4155"
+  "version": "7293196befd82ea65e294c5082d6734e9a6b6662"
 }
