@@ -2,6 +2,14 @@
 
 ## 2026-12-28 — Source updated; live rules unchanged
 
+- Published the sanitized public feed from source version `7293196befd82ea65e294c5082d6734e9a6b6662`.
+- Current live default remains: **C1, cap 1, AO 5/34**.
+- No XAUUSD live rule changed in this source update. The source only moved the Awesome Oscillator in the separate manual Pocket Options strategy document from 112/192 to 21/55, with the source README noting the live setup stays on AO 5/34.
+- Live entry filters remain: M15 trio agreement, H1 volatility filter, M15 ATR(14) angle at least 50 degrees, and MACD(12,26) plus fast AO(5,34) momentum zero-line confirmation.
+- One entry per passing confirmation, one position at a time, 24-hour time exit.
+
+## 2026-12-28 — Source updated; live rules unchanged
+
 - Published the sanitized public feed from source version `f648974e600077015ad836d73c96f2760cea4155`.
 - Current live default remains: **C1, cap 1, AO 5/34**.
 - No XAUUSD live rule changed in this source update. The source only moved the Awesome Oscillator in the separate manual Pocket Options strategy document from 5/34 to 112/192, with the source README noting the live setup stays on AO 5/34.
