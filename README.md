@@ -4,14 +4,14 @@ Public, sanitized strategy updates from The Passive CEO. This feed contains the 
 
 - Machine-readable feed: `feed.json`
 - Human-readable update log: `UPDATES.md`
-- Source version: `971d635633b3534be43c5d61f689627cc47c06a3`
-- Source updated: `2026-12-26T10:22:14Z`
+- Source version: `80970e7703a68aab282d72dde69124e7ca407267`
+- Source updated: `2026-12-28T15:06:41Z`
 
 ## Current live default: C1, cap 1, AO 5/34
 
 AO 9/61 was tested on 25 Dec 2026 and rejected for the live setup; it is a dated test record only, not the live default. The live momentum AO returns to 5/34.
 
-Latest source update on 26 Dec 2026 added an agent skill file to the source; the live default did not change and remains C1, cap 1, AO 5/34.
+Latest source update on 28 Dec 2026 added a separate manual-strategy document to the source and linked it from the source README; that document states it does not change the XAUUSD strategy, and the live default did not change and remains C1, cap 1, AO 5/34.
 
 ### Standing bias
 
