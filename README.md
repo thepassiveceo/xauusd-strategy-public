@@ -4,14 +4,14 @@ Public, sanitized strategy updates from The Passive CEO. This feed contains the 
 
 - Machine-readable feed: `feed.json`
 - Human-readable update log: `UPDATES.md`
-- Source version: `f648974e600077015ad836d73c96f2760cea4155`
-- Source updated: `2026-12-28T15:38:23Z`
+- Source version: `7293196befd82ea65e294c5082d6734e9a6b6662`
+- Source updated: `2026-12-28T15:46:00Z`
 
 ## Current live default: C1, cap 1, AO 5/34
 
 AO 9/61 was tested on 25 Dec 2026 and rejected for the live setup; it is a dated test record only, not the live default. The live momentum AO returns to 5/34.
 
-Latest source updates on 28 Dec 2026 only moved the Awesome Oscillator in the separate manual Pocket Options strategy document from 5/34 to 112/192, with the source README noting the live setup stays on AO 5/34. That manual document does not change the XAUUSD strategy, and the live default did not change and remains C1, cap 1, AO 5/34.
+Latest source updates on 28 Dec 2026 only moved the Awesome Oscillator in the separate manual Pocket Options strategy document from 112/192 to 21/55, with the source README noting the live setup stays on AO 5/34. That manual document does not change the XAUUSD strategy, and the live default did not change and remains C1, cap 1, AO 5/34.
 
 ### Standing bias
 
