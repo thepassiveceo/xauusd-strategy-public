@@ -1,15 +1,15 @@
 {
   "evidence_note": "Historical research only; small sample (29 trades); bootstrap interval includes zero; not a promise of future results. Paper-test before real-money use.",
-  "feed_generated_at": "2026-12-26T10:24:25Z",
+  "feed_generated_at": "2026-12-28T15:10:01Z",
   "files": {
     "feed": "feed.json",
     "readme": "README.md",
     "updates": "UPDATES.md"
   },
-  "latest_source_change": "Source added an agent skill file; live default unchanged (C1, cap 1, AO 5/34).",
+  "latest_source_change": "Source added a separate manual-strategy document and README link; XAUUSD live default unchanged (C1, cap 1, AO 5/34).",
   "name": "XAUUSD Public Strategy Feed",
   "publisher": "The Passive CEO",
-  "source_updated_at": "2026-12-26T10:22:14Z",
+  "source_updated_at": "2026-12-28T15:06:41Z",
   "status": "live",
   "strategy": {
     "bias_confirmation": "All bias timeframes align, hold on a second consecutive hourly check, and H1 ZigZag gate agrees.",
@@ -35,5 +35,5 @@
     "name": "C1 cap 1 AO 5/34",
     "research_variants_are_live": false
   },
-  "version": "971d635633b3534be43c5d61f689627cc47c06a3"
+  "version": "80970e7703a68aab282d72dde69124e7ca407267"
 }
