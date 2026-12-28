@@ -1,5 +1,13 @@
 # XAUUSD Strategy Updates
 
+## 2026-12-28 — Source updated; live rules unchanged
+
+- Published the sanitized public feed from source version `80970e7703a68aab282d72dde69124e7ca407267`.
+- Current live default remains: **C1, cap 1, AO 5/34**.
+- No live rule changed in this source update. The source added a separate manual-strategy document and linked it from the source README; that document states it does not change the XAUUSD strategy.
+- Live entry filters remain: M15 trio agreement, H1 volatility filter, M15 ATR(14) angle at least 50 degrees, and MACD(12,26) plus fast AO(5,34) momentum zero-line confirmation.
+- One entry per passing confirmation, one position at a time, 24-hour time exit.
+
 ## 2026-12-26 — Source updated; live rules unchanged
 
 - Published the sanitized public feed from source version `971d635633b3534be43c5d61f689627cc47c06a3`.
