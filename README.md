@@ -4,14 +4,14 @@ Public, sanitized strategy updates from The Passive CEO. This feed contains the 
 
 - Machine-readable feed: `feed.json`
 - Human-readable update log: `UPDATES.md`
-- Source version: `80970e7703a68aab282d72dde69124e7ca407267`
-- Source updated: `2026-12-28T15:06:41Z`
+- Source version: `dfcda12f2ac4b399473bc28c16b7e48e65075284`
+- Source updated: `2026-12-28T15:12:55Z`
 
 ## Current live default: C1, cap 1, AO 5/34
 
 AO 9/61 was tested on 25 Dec 2026 and rejected for the live setup; it is a dated test record only, not the live default. The live momentum AO returns to 5/34.
 
-Latest source update on 28 Dec 2026 added a separate manual-strategy document to the source and linked it from the source README; that document states it does not change the XAUUSD strategy, and the live default did not change and remains C1, cap 1, AO 5/34.
+Latest source updates on 28 Dec 2026 only edited the separate manual Pocket Options strategy document (Stochastic removed because the platform does not offer it, and the stretched-leg check clarified using the ZigZag leg versus Bollinger distance, with no numeric cut-off). That document does not change the XAUUSD strategy, and the live default did not change and remains C1, cap 1, AO 5/34.
 
 ### Standing bias
 
