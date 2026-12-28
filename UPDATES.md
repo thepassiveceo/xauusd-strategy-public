@@ -2,6 +2,14 @@
 
 ## 2026-12-28 — Source updated; live rules unchanged
 
+- Published the sanitized public feed from source version `dfcda12f2ac4b399473bc28c16b7e48e65075284`.
+- Current live default remains: **C1, cap 1, AO 5/34**.
+- No XAUUSD live rule changed in this source update. The source only edited the separate manual Pocket Options strategy document: Stochastic was removed because the platform does not offer it, and the stretched-leg check was clarified (compare how far the ZigZag leg has moved from its start with the middle-to-outer Bollinger Band distance at the band touch; skip if the leg has moved much more than that distance; no numeric cut-off given).
+- Live entry filters remain: M15 trio agreement, H1 volatility filter, M15 ATR(14) angle at least 50 degrees, and MACD(12,26) plus fast AO(5,34) momentum zero-line confirmation.
+- One entry per passing confirmation, one position at a time, 24-hour time exit.
+
+## 2026-12-28 — Source updated; live rules unchanged
+
 - Published the sanitized public feed from source version `80970e7703a68aab282d72dde69124e7ca407267`.
 - Current live default remains: **C1, cap 1, AO 5/34**.
 - No live rule changed in this source update. The source added a separate manual-strategy document and linked it from the source README; that document states it does not change the XAUUSD strategy.
